@@ -33,7 +33,7 @@ class Settings(BaseSettings):
     local_storage_dir: Path = Path("./local_s3_data")
 
     # Server settings
-    app_host: str = "127.0.0.1"
+    app_host: str = "0.0.0.0"
     app_port: int = 8000
     max_upload_mb: int = 100
 
